@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Crack Diary Taster - Crack &amp; Movement Monitoring Record | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Crack Check">
+<title>Wall Crack Monitoring Record - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real crack and movement checks for home buyers or home owners: where to look, how to measure, when to call a professional. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#D9BF9E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M11 10l2 3-2 2 2 3"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; Crack Diary Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Wall Crack Monitoring Record Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">📏 For home buyers and home owners</span>
       <h1>Is it just a crack, <em>or is it moving?</em></h1>
-      <p class="lede">Real points, pulled from Crack Diary, the Full Edition by The Snag Tag. Where to look, how to measure, and when a professional should see it. No signup, no scare tactics.</p>
+      <p class="lede">Real points, pulled from Wall Crack Monitoring Record, the Full Edition by The Snag Tag. Where to look, how to measure, and when a professional should see it. No signup, no scare tactics.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -249,7 +256,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
 
   <section class="screen" id="screen-result">
     <div class="result-head">
-      <div class="kicker">Your Crack Diary Taster</div>
+      <div class="kicker">Your Wall Crack Monitoring Record Taster</div>
       <h1 id="resultHeadline">Here's what you found</h1>
     </div>
 
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Crack Diary - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Wall Crack Monitoring Record - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -318,7 +327,7 @@ const PRODUCTS = {
         "how": "Look at the corners of every window and door, inside and outside. Photograph any crack with a ruler in the shot and note which way it runs and whether it is wider at one end.",
         "standard": "InterNACHI: inspectors report indications of possible foundation movement, such as sheetrock cracks, brick cracks, out-of-square door frames and unlevel floors.",
         "tip": "Stand in the corner of the room and look along the wall. Cracks catch the light far better at an angle.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Sweep (Around windows and doors) · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition),Hiding Place (Around windows and doors) · InterNACHI Standards of Practice 3.3"
       },
       {
         "zone": "Openings",
@@ -331,7 +340,7 @@ const PRODUCTS = {
         "how": "With permission, open and close internal doors and windows. Note any that stick, don't latch, or have a gap that is wider at one end. Photograph the gap.",
         "standard": "InterNACHI: out-of-square door frames are reported as indications of possible foundation movement.",
         "tip": "Look at the gap along the top of a closed door. If it slopes from one side to the other, note it.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Master Check (Doors and windows) · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Trail Point (Doors and windows) · InterNACHI Standards of Practice 3.3"
       },
       {
         "zone": "Outside",
@@ -344,7 +353,7 @@ const PRODUCTS = {
         "how": "Walk around every side. Photograph any crack, note whether it follows the mortar or runs through bricks or blocks, and whether it is wider at the top or bottom.",
         "standard": "InterNACHI: brick cracks are reported as indications of possible foundation movement.",
         "tip": "Check where extensions and bays meet the main house. Junctions are a common place for cracks.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Sweep (External walls) · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition),Hiding Place (External walls) · InterNACHI Standards of Practice 3.3"
       },
       {
         "zone": "Measure",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "Measure the widest point with a ruler or crack width gauge, and photograph it with the ruler in shot. BRE's guide: under about 1 mm (0.04 in) are fine cracks, up to about 5 mm (0.2 in) are easily filled, and wider cracks should be assessed by a building professional.",
         "standard": "BRE Digest 251 (UK): categories 0-2, up to about 5 mm (0.2 in), are described as aesthetic; 3-4 as serviceability; 5 as stability.",
         "tip": "A plastic crack width card costs very little and is easier to read than a ruler for small cracks.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Width guide · BRE · Designing Buildings"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Width guide · BRE · Designing Buildings"
       },
       {
         "zone": "Floors",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "Walk each room. Notice any slope, and look for gaps opening between the floor and skirting boards. Note the room and direction.",
         "standard": "InterNACHI: unlevel floors are reported as indications of possible foundation movement.",
         "tip": "A marble or a small ball on the floor is a quick, gentle way to spot a slope.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Master Check (Sloping floors) · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Trail Point (Sloping floors) · InterNACHI Standards of Practice 3.3"
       },
       {
         "zone": "Hidden",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "Note the location and photograph it. Ask the seller why the area was redecorated, and whether there were cracks there before.",
         "standard": "Professional practice. BRE: whether cracks are widening significantly affects assessment, so earlier history matters.",
         "tip": "Look at wallpaper seams and tiles too. They hide cracks as well as paint does.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Master Check (Fresh filler) · Professional practice · BRE"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Trail Point (Fresh filler) · Professional practice · BRE"
       },
       {
         "zone": "Outside",
@@ -396,7 +405,7 @@ const PRODUCTS = {
         "how": "Note large trees and shrubs near the house, their approximate distance from the walls, and any leaking drains or downpipes near cracked areas.",
         "standard": "Designing Buildings (summarising BRE Digest 251): causes of cracking include ground movement such as clay shrinkage and heave, and tree roots.",
         "tip": "Pace out the distance from the tree to the wall and write it down. A professional will ask.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Sweep (Trees, drains) · Designing Buildings"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition),Hiding Place (Trees, drains) · Designing Buildings"
       },
       {
         "zone": "Ask Before You Buy",
@@ -409,7 +418,7 @@ const PRODUCTS = {
         "how": "Ask: Any cracks, movement or subsidence? Any structural repairs or underpinning, and is there a certificate? Any surveys or monitoring records? Any insurance claims? Get answers in writing.",
         "standard": "BRE: whether crack widths are increasing significantly affects assessment. Disclosure duties differ between countries.",
         "tip": "Ask by email after the viewing, so the answers are in writing.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Questions for the seller · BRE · Professional practice"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Questions for the seller · BRE · Professional practice"
       }
     ]
   },
@@ -430,7 +439,7 @@ const PRODUCTS = {
         "how": "Photograph each crack square-on with a ruler or tape touching the wall, plus a wider photo showing where it is. Date every photo.",
         "standard": "Professional practice. BRE: whether cracks are widening significantly affects assessment.",
         "tip": "Keep all crack photos in one phone album named by room. Future you will thank you.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Safe steps · Professional practice · BRE"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Safe steps · Professional practice · BRE"
       },
       {
         "zone": "Monitor",
@@ -443,7 +452,7 @@ const PRODUCTS = {
         "how": "Mark the measuring point with a small dated pencil line. Re-measure at the same spot with the same tool every few weeks or months, and log each reading.",
         "standard": "BRE: whether the widths of cracks are increasing with time significantly affects assessment.",
         "tip": "Measure at the same time of year for comparison, as well as in between. Seasons can matter.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Crack Monitor · BRE"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Crack Monitor · BRE"
       },
       {
         "zone": "Measure",
@@ -456,7 +465,7 @@ const PRODUCTS = {
         "how": "Measure the widest point. If any crack is wider than about 5 mm, or is getting wider, ask a building professional or structural engineer to assess it.",
         "standard": "BRE Digest 251 (UK): categories 0-2 (up to about 5 mm) aesthetic; 3-4 serviceability; 5 stability. A building professional should be consulted where damage is significant.",
         "tip": "Measure at the widest point, not the average. That's the number a professional needs.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Width guide · BRE · Designing Buildings"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Width guide · BRE · Designing Buildings"
       },
       {
         "zone": "Openings",
@@ -469,7 +478,7 @@ const PRODUCTS = {
         "how": "Note which doors or windows stick, when it started, and the shape of the gap around the frame. Photograph it and check nearby walls for cracks.",
         "standard": "InterNACHI: out-of-square door frames are reported as indications of possible foundation movement.",
         "tip": "Doors can also stick with humidity. Note the weather too, so a professional can compare.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Master Check (Doors and windows) · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Trail Point (Doors and windows) · InterNACHI Standards of Practice 3.3"
       },
       {
         "zone": "Repairs",
@@ -482,7 +491,7 @@ const PRODUCTS = {
         "how": "Before filling, photograph and measure the crack and log it. If it reopens after filling, record that too: it's useful evidence.",
         "standard": "Professional practice. BRE: whether cracks are widening significantly affects assessment.",
         "tip": "If you must fill it, take the photo first and write the date and width in pencil next to it.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Safe steps · Professional practice · BRE"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Safe steps · Professional practice · BRE"
       },
       {
         "zone": "Outside",
@@ -495,7 +504,7 @@ const PRODUCTS = {
         "how": "Look at drains, gullies and downpipes near cracked walls for leaks, pooling or damage. Record them, and use the Plumbing or Roof checks for detail.",
         "standard": "Designing Buildings (summarising BRE Digest 251): causes of cracking include ground movement such as subsidence. Reporting nearby leaks: professional practice.",
         "tip": "Look after heavy rain. Pooling next to a crack is much easier to see then.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Master Check (Leaks near cracks) · Designing Buildings · Professional practice"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), Trail Point (Leaks near cracks) · Designing Buildings · Professional practice"
       },
       {
         "zone": "Outside",
@@ -508,7 +517,7 @@ const PRODUCTS = {
         "how": "Look from a safe distance. Do not lean on, climb or push the wall. Keep children away from it and ask a building professional to assess it.",
         "standard": "Professional practice.",
         "tip": "Sight along the top of the wall from one end. Leans and bulges show up clearly.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, Sweep (Garden and boundary walls) · Professional practice"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition),Hiding Place (Garden and boundary walls) · Professional practice"
       },
       {
         "zone": "Act",
@@ -521,19 +530,19 @@ const PRODUCTS = {
         "how": "Call a building professional or structural engineer if a crack is wider than about 5 mm (0.2 in), is getting wider, runs through bricks, shows on both sides of a wall, or comes with sticking doors, sloping floors or bulging walls.",
         "standard": "BRE: a building professional should be consulted where damage is significant. InterNACHI lists cracks, out-of-square frames and unlevel floors as indications of possible foundation movement.",
         "tip": "Save a building professional's number now, so you're not searching in a hurry.",
-        "src": "Source: Beneath the Surface - Cracks & Movement, How priorities are defined · BRE · InterNACHI Standards of Practice 3.3"
+        "src": "Source: Wall Crack Monitoring Record (Full Edition), How priorities are defined · BRE · InterNACHI Standards of Practice 3.3"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 18-area Sweep</strong>: extension junctions, chimneys, garden walls, paving, stairs, tiles, cellar and roof space.",
-    "<strong>20 Master Checks</strong>, a Evidence File with 3-photo evidence, questions for the seller and a printable record."
+    "<strong>All 18 Hiding Places</strong>: extension junctions, chimneys, garden walls, paving, stairs, tiles, cellar and roof space.",
+    "<strong>20 Trail Points</strong>, a Evidence File with 3-photo evidence, questions for the seller and a printable record."
   ],
   "owner": [
     "<strong>A Crack Monitor</strong> that logs repeat readings and shows how much each crack has changed since the first one.",
-    "<strong>20 Master Checks, an 18-area Sweep</strong>, 3-photo evidence, 7 safe steps and a printable record."
+    "<strong>20 Trail Points, 18 Hiding Places</strong>, 3-photo evidence, 7 safe steps and a printable record."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Crack Diary Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Wall Crack Monitoring Record Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My Crack Diary Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Wall Crack Monitoring Record Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Cracks &amp; Movement tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Wall Crack Monitoring Record, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not a structural survey. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Crack Diary, the Full Edition, goes much further: an 18-area sweep, a crack monitor that tracks change over time, an Evidence File with photo evidence and a printable record for your surveyor, engineer or seller.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed crack and movement gaps. Crack Diary, the Full Edition, helps you measure, photograph and monitor each one, so a building professional has real evidence to work with.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Wall Crack Monitoring Record, the Full Edition, goes much further: 18 Hiding Places, a crack monitor that tracks change over time, an Evidence File with photo evidence and a printable record for your surveyor, engineer or seller.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed crack and movement gaps. Wall Crack Monitoring Record, the Full Edition, helps you measure, photograph and monitor each one, so a building professional has real evidence to work with.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open Crack Diary - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Wall Crack Monitoring Record - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
